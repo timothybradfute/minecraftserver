@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gentleman's Rules</title>
+<meta name="claude:search" content="Rules, world info and join steps for a private Minecraft survival server. A dark green page with brass accents and pixel-style headings, with sections for the code of conduct, the overworld, nether and end, and how to apply through a form and Discord.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout: single centered column, brass-ruled sections on a deep green ground */
+:root{
+  --bg:#101c16; --panel:#182a21; --line:#2c4538; --text:#e9efea; --muted:#9db3a6;
+  --brass:#d8a73f; --danger:#e8604f; --danger-bg:#2a1a17;
+  --display:'Press Start 2P',ui-monospace,monospace; --body:'IBM Plex Sans',system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--body)}
+main{max-width:760px;margin:0 auto;padding:0 20px 56px}
+h1,h2{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0}
+a{color:var(--brass)}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.hero{padding:56px 0 36px;border-bottom:4px solid var(--brass)}
+.hero p.kicker{margin:0 0 14px;color:var(--brass);font:600 13px var(--body);letter-spacing:.14em;text-transform:uppercase}
+.hero h1{font-size:clamp(26px,6.5vw,44px);line-height:1.25}
+.hero p.lede{margin:18px 0 0;color:var(--muted);max-width:52ch;font-size:17px}
+</style>
+<header class="hero">
+  <p class="kicker">Minecraft server</p>
+  <h1>Gentleman's Rules</h1>
+  <p class="lede">Duel, prank and plunder, but play fair. Read the rules, check the world limits, then apply to join.</p>
+</header>
+
+<style>
+section{padding-top:44px}
+h2{font-size:clamp(15px,3.6vw,20px);line-height:1.4;margin-bottom:20px;color:var(--text)}
+.rules{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.rule{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--brass);padding:16px 18px}
+.rule .tag{display:block;font:600 12px var(--body);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.rule.yes .tag{color:#7fd39a}
+.rule.no .tag{color:var(--danger)}
+.rule.yes{border-left-color:#7fd39a}
+.rule.no{border-left-color:var(--danger)}
+.rule strong{display:block;font-size:18px;font-weight:600;line-height:1.35}
+.rule span.sub{color:var(--muted);font-size:15px}
+.rule.wide{grid-column:1/-1;border-left-color:var(--brass)}
+@media (max-width:520px){.rules{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section aria-labelledby="rules-h">
+  <h2 id="rules-h">The Code</h2>
+  <div class="rules">
+    <div class="rule yes"><span class="tag">Allowed</span><strong>Duels</strong><span class="sub">Settle it face to face.</span></div>
+    <div class="rule no"><span class="tag">Banned</span><strong>Murder</strong><span class="sub">No killing outside a duel.</span></div>
+    <div class="rule yes"><span class="tag">Encouraged</span><strong>Pranks</strong><span class="sub">Keep them fun, not destructive.</span></div>
+    <div class="rule no"><span class="tag">Banned</span><strong>Griefing</strong><span class="sub">Don't wreck other people's builds.</span></div>
+    <div class="rule yes"><span class="tag">Encouraged</span><strong>Break-ins</strong><span class="sub">Get into vaults the proper way.</span></div>
+    <div class="rule no"><span class="tag">Banned</span><strong>Mining into vaults</strong><span class="sub">No tunneling around the door.</span></div>
+    <div class="rule wide"><span class="tag" style="color:var(--brass)">Disputes</span><strong>Moderators decide.</strong><span class="sub">They settle disputes unless a proper government is in place.</span></div>
+  </div>
+</section>
+
+<style>
+.worlds{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.world{background:var(--panel);border:1px solid var(--line);padding:18px}
+.world h3{margin:0 0 4px;font:600 13px var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--brass)}
+.world .big{font:400 20px/1.3 var(--display);margin:6px 0 8px}
+.world p{margin:0;color:var(--muted);font-size:15px}
+.alert{margin-top:12px;background:var(--danger-bg);border:1px solid var(--danger);padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.alert .badge{flex:none;background:var(--danger);color:#1a0d0b;font:600 12px var(--body);letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;margin-top:2px}
+.alert p{margin:0}
+.alert p strong{display:block;font-weight:600}
+.alert p span{color:#f0b8b0;font-size:15px}
+.note{margin-top:12px;border:1px solid var(--line);padding:14px 18px;color:var(--muted);font-size:15px}
+.note b{color:var(--text);font-weight:600}
+@media (max-width:640px){.worlds{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section aria-labelledby="world-h">
+  <h2 id="world-h">The Worlds</h2>
+  <div class="worlds">
+    <div class="world"><h3>Overworld</h3><div class="big">7,500</div><p>Approximate border diameter in blocks, measured from 0,0.</p></div>
+    <div class="world"><h3>Nether</h3><div class="big">No border</div><p>Travel as far as you like.</p></div>
+    <div class="world"><h3>The End</h3><div class="big">No border</div><p>Open in every direction.</p></div>
+  </div>
+  <div class="alert" role="alert">
+    <span class="badge">Danger</span>
+    <p><strong>Never build a portal outside the world border.</strong><span>It will likely kill you.</span></p>
+  </div>
+  <div class="note"><b>Mining near the border</b> can cause suffocation, so be careful. The server also shuts down now and then for backups.</div>
+</section>
+
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--panel);border:1px solid var(--line);padding:18px 18px 18px 64px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:32px;height:32px;display:grid;place-items:center;background:var(--brass);color:#1a1405;font:400 14px var(--display)}
+.steps h3{margin:0 0 4px;font-size:17px;font-weight:600}
+.steps p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.btn{display:inline-block;background:var(--brass);color:#1a1405;font-weight:600;text-decoration:none;padding:10px 18px;border:2px solid var(--brass);transition:background .15s,color .15s}
+.btn:hover{background:transparent;color:var(--brass)}
+.btn.alt{background:transparent;color:var(--brass)}
+.btn.alt:hover{background:var(--brass);color:#1a1405}
+.tag-opt{font:600 11px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:2px 6px;margin-left:8px;vertical-align:middle}
+</style>
+<section aria-labelledby="join-h">
+  <h2 id="join-h">How to Join</h2>
+  <ol class="steps">
+    <li>
+      <h3>Fill out the Google form</h3>
+      <p>It takes a minute and lets me know who you are.</p>
+      <a class="btn" href="https://forms.gle/46hyi1iswyG8dsFx9">Open the form</a>
+    </li>
+    <li>
+      <h3>Wait for the friend request</h3>
+      <p>After you submit the form, I'll add you as a friend on Minecraft at the earliest convenience, generally in the evening.</p>
+    </li>
+    <li>
+      <h3>Join the Discord <span class="tag-opt">Optional</span></h3>
+      <p>Not required, but recommended.</p>
+      <a class="btn alt" href="https://discord.gg/YkpwSeuU">Join the Discord</a>
+    </li>
+  </ol>
+</section>
+
+</main>
+</body>
+</html>
